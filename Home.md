@@ -1,0 +1,2 @@
+# Why are we here?
+Ideally, this is Sabermetrics for the board game Twilight Struggle: using advanced or new statistics to track board states and suggest ideas for optimal tactics on a higher level than what common knowledge would suggest. In the process of trying to answer some of the questions we have about this game (foremost, "why am I so bad?"), we accidentally programmed most of the game logic.
